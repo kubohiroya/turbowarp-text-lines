@@ -25,15 +25,15 @@ node scripts/prepare-pages.mjs         # pnpm run pages:build
 `--check`はディスクへ書き込まず、opcode・参照・拡張IDとコミット済みSB3を検査します。
 拡張JSを更新した場合も、`samples:build`でSB3を再生成して差分を確認します。
 
-## サンドボックスなしの実行
+## 拡張JSの同梱
 
-`extension.unsandboxed: true`の場合、コミット済みの拡張JSを`data:` URLとしてSB3へ
-同梱します。TurboWarp公式Editorは、任意のHTTPS URLを参照するプロジェクトには
-サンドボックスなしの選択肢を出しません。同梱した拡張では、通常の確認画面で
-利用者自身がサンドボックスなしの実行を選択できます。自動で許可する処理はありません。
+コミット済みの拡張JSを、内容を変えずに`data:` URLとしてSB3へ同梱します。
+npmで公開済みの公式拡張と1バイトも違わないため、TurboWarp Plus Editorでは確認画面なしに、
+サンドボックスなしで動きます。行を書き足したり別のコードで包んだりすると、確認画面が出ます。
+未公開の変更を含む拡張JSでも、npmで公開するまでは確認画面が出ます。
 
 Text LinesはScratchリストへ直接書き込むため`true`です。READMEのEditorリンクを開き、
-拡張の確認画面で**Run without sandbox**を選んで**Allow**し、緑の旗を押します。
+緑の旗を押します。
 拡張本体と背景が同梱されるため、ダウンロード済みのSB3は追加のJS取得を必要としません。
 
 ## PagesとREADMEの約束
@@ -41,7 +41,7 @@ Text LinesはScratchリストへ直接書き込むため`true`です。READMEの
 `pages:build`は`_site/`へ`docs/`・`dist/`・登録されたSB3を集めます。
 Pages workflowはこれを公開します。元データやビルド用スクリプトは配信物へコピーしません。
 
-Editorリンクは`https://turbowarp.org/editor?project_url=`に
+Editorリンクは`https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&project_url=`（英語版は`lang=en`）に
 `<baseURL>samples/<name>.sb3`をURLエンコードして付けます。
 READMEと日英ガイドにはEditorリンク・直接ダウンロード・実行操作・期待結果を記載します。
 任意の外部URLからの取得にはCORSが必要で、GitHub Pagesは対応しています。

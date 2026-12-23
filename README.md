@@ -30,10 +30,9 @@ The ready-to-use JavaScript file is committed to this repository. You do not nee
 
 ## Runnable sample
 
-[**Open Lines to List in TurboWarp Editor**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-text-lines%2Fsamples%2Flines-to-list.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-text-lines/samples/lines-to-list.sb3)
+[**Open Lines to List in TurboWarp Plus Editor**](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-text-lines%2Fsamples%2Flines-to-list.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-text-lines/samples/lines-to-list.sb3)
 
-Allow the custom extension to load, choose **Run without sandbox**, and
-click the green flag. The stage shows **Line count: 3**, **Second line: Banana**,
+Click the green flag. The stage shows **Line count: 3**, **Second line: Banana**,
 and a **Lines** list containing Apple, Banana, and Cherry. Running it again replaces
 the list. The sample uses three Text Lines blocks and no other extensions.
 

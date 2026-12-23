@@ -30,9 +30,9 @@ TurboWarpのプロジェクトで複数行テキストを扱います。Text Lin
 
 ## 実行できるサンプル
 
-[**TurboWarp EditorでLines to Listを開く**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-text-lines%2Fsamples%2Flines-to-list.sb3) · [SB3をダウンロード](https://kubohiroya.github.io/turbowarp-text-lines/samples/lines-to-list.sb3)
+[**TurboWarp Plus EditorでLines to Listを開く**](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-text-lines%2Fsamples%2Flines-to-list.sb3) · [SB3をダウンロード](https://kubohiroya.github.io/turbowarp-text-lines/samples/lines-to-list.sb3)
 
-拡張の確認画面で**Run without sandbox**を選んで**Allow**し、緑の旗を押します。
+緑の旗を押します。
 行数`3`、2行目`Banana`、リスト`Apple, Banana, Cherry`を表示します。
 最初の`Input text`設定ブロックを編集して試せます。再実行時はリストを置き換えます。
 検証対象の拡張JSと背景をSB3へ同梱しており、追加のJS取得は不要です。
