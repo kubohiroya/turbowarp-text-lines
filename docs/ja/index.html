@@ -11,7 +11,8 @@
     <link rel="alternate" hreflang="en" href="https://kubohiroya.github.io/turbowarp-text-lines/">
     <link rel="alternate" hreflang="ja" href="https://kubohiroya.github.io/turbowarp-text-lines/ja/">
     <link rel="alternate" hreflang="x-default" href="https://kubohiroya.github.io/turbowarp-text-lines/">
-  </head>
+  <link rel="stylesheet" href="../assets/package-overview.css">
+</head>
   <body>
     <header class="site-header">
       <div class="appbar">
@@ -27,15 +28,25 @@
     </header>
 
     <main id="top">
-      <section class="hero">
-        <p class="eyebrow">TurboWarp拡張機能ガイド</p>
-        <h1>テキストを、行ごとに。</h1>
+      <section class="package-overview" data-package-overview aria-labelledby="overview-purpose">
+    <div class="overview-panel">
+      <p class="overview-name">Text Lines</p>
+      <h1 class="overview-purpose" id="overview-purpose">文章を行ごとにリストにする</h1>
+      <div class="overview-example" role="img" aria-label="赤と青を改行した文章が、リストの1番目と2番目に入る。">
+        <span class="overview-value">赤<br>青</span>
+        <span aria-hidden="true">→</span>
+        <span class="overview-value overview-result">① 赤<br>② 青</span>
+      </div>
+    </div>
+  </section>
+      <div class="overview-details">
         <p class="lead">4つのシンプルなブロックで、テキストの行数を数え、1行を取り出し、全行をJSONで取り出したりScratchのリストへ書き込んだりできます。</p>
         <div class="hero-actions">
           <a class="button primary" href="#start">Text Linesを使い始める</a>
           <a class="button" href="https://github.com/kubohiroya/turbowarp-text-lines">GitHubでソースを見る</a>
         </div>
-      </section>
+      </div>
+      
 
       <section class="section" id="sample">
         <h2>実行できるサンプル</h2>

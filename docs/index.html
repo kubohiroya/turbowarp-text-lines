@@ -20,6 +20,7 @@
 #extension-block-reference code{white-space:pre-wrap}
 #extension-block-reference a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 </style>
+<link rel="stylesheet" href="assets/package-overview.css">
 </head>
   <body>
     <header class="site-header">
@@ -35,16 +36,26 @@
       </div>
     </header>
 
-    <main id="top"><p lang="en" class="complete-block-reference-link"><a href="#extension-block-reference">Complete block reference (4 blocks)</a></p>
-      <section class="hero">
-        <p class="eyebrow">TurboWarp extension guide</p>
-        <h1>Turn text into lines.</h1>
+    <main id="top">
+      <section class="package-overview" data-package-overview aria-labelledby="overview-purpose">
+    <div class="overview-panel">
+      <p class="overview-name">Text Lines</p>
+      <h1 class="overview-purpose" id="overview-purpose">Turn lines into a list.</h1>
+      <div class="overview-example" role="img" aria-label="Red and Blue on separate lines become list items one and two.">
+        <span class="overview-value">Red<br>Blue</span>
+        <span aria-hidden="true">→</span>
+        <span class="overview-value overview-result">① Red<br>② Blue</span>
+      </div>
+    </div>
+  </section>
+      <div class="overview-details">
         <p class="lead">Count lines, read one line, get every line as JSON, or copy every line into a Scratch list with four focused blocks.</p>
         <div class="hero-actions">
           <a class="button primary" href="#start">Start using Text Lines</a>
           <a class="button" href="https://github.com/kubohiroya/turbowarp-text-lines">View source on GitHub</a>
         </div>
-      </section>
+      </div>
+      <p lang="en" class="complete-block-reference-link"><a href="#extension-block-reference">Complete block reference (4 blocks)</a></p>
 
       <section class="section" id="sample">
         <h2>Runnable sample</h2>
