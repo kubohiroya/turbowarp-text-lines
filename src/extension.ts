@@ -40,7 +40,7 @@ export class TextLinesExtension {
       blocks: blockDefinitions.map((block) => this.toScratchBlock(block)),
       menus: {
         LIST_MENU: {
-          acceptReporters: true,
+          ...definitions.menus.LIST_MENU,
           items: 'getLists'
         }
       }

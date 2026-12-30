@@ -3,6 +3,9 @@
 // Description: Count, read, and split text by lines in TurboWarp.
 // By: Hiroya Kubo
 // License: MPL-2.0
+// Version: 0.8.4
+// Package: @kubohiroya/turbowarp-text-lines
+// Repository: https://github.com/kubohiroya/turbowarp-text-lines
 
 (function (Scratch) {
   'use strict';
@@ -308,7 +311,8 @@ var block_definitions_default = {
 				}
 			}
 		}
-	]
+	],
+	menus: { "LIST_MENU": { "acceptReporters": true } }
 };
 //#endregion
 //#region \0@oxc-project+runtime@0.148.0/helpers/esm/typeof.js
@@ -370,7 +374,7 @@ var TextLinesExtension = class {
 			color1: extensionConfig.color1,
 			blocks: blockDefinitions.map((block) => this.toScratchBlock(block)),
 			menus: { LIST_MENU: {
-				acceptReporters: true,
+				...block_definitions_default.menus.LIST_MENU,
 				items: "getLists"
 			} }
 		};
