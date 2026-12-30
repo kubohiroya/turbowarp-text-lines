@@ -1,0 +1,61 @@
+{
+  "formatVersion": 1,
+  "id": "kubohiroyatextlines",
+  "blocks": [
+    {
+      "opcode": "lineAt",
+      "blockType": "REPORTER",
+      "arguments": [
+        {
+          "id": "LINE",
+          "type": "NUMBER"
+        },
+        {
+          "id": "TEXT",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "opcode": "lineCount",
+      "blockType": "REPORTER",
+      "arguments": [
+        {
+          "id": "TEXT",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "opcode": "linesJson",
+      "blockType": "REPORTER",
+      "arguments": [
+        {
+          "id": "TEXT",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "opcode": "writeLinesToList",
+      "blockType": "COMMAND",
+      "arguments": [
+        {
+          "id": "LIST",
+          "type": "STRING",
+          "menu": "LIST_MENU"
+        },
+        {
+          "id": "TEXT",
+          "type": "STRING"
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "id": "LIST_MENU",
+      "acceptReporters": true
+    }
+  ]
+}

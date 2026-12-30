@@ -39,5 +39,8 @@
         "LIST": {"type": "STRING", "menu": "LIST_MENU"}
       }
     }
-  ]
+  ],
+  "menus": {
+    "LIST_MENU": {"acceptReporters": true}
+  }
 }
