@@ -3,7 +3,7 @@
 // Description: Count, read, and split text by lines in TurboWarp.
 // By: Hiroya Kubo
 // License: MPL-2.0
-// Version: 0.8.4
+// Version: 0.8.5
 // Package: @kubohiroya/turbowarp-text-lines
 // Repository: https://github.com/kubohiroya/turbowarp-text-lines
 
