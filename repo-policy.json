@@ -2,11 +2,36 @@
   "schemaVersion": 1,
   "productName": "TurboWarp-Text-Lines",
   "packageType": "extension",
+  "author": {
+    "name": "Hiroya Kubo",
+    "email": "hiroya@cuc.ac.jp",
+    "url": "https://github.com/kubohiroya"
+  },
+  "repository": "kubohiroya/turbowarp-text-lines",
   "licensePolicy": "mpl-2.0",
+  "canonicalReadme": "README.md",
+  "localizedReadmes": {
+    "ja": "README.ja.md"
+  },
+  "readme": {
+    "headings": {
+      "What it does": false,
+      "Requirements and safety": false
+    },
+    "pinnedExample": false
+  },
   "packageManager": "pnpm",
   "node": {
     "minimum": "24"
   },
+  "requiredFiles": [
+    "README.md",
+    "LICENSE"
+  ],
+  "migrationChecklist": [
+    "Keep the extension ID and the block opcodes that saved projects use.",
+    "Run pnpm run check before publishing generated artifacts."
+  ],
   "extension": {
     "id": "kubohiroyatextlines",
     "bundle": "dist/text-lines.js"
